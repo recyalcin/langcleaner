@@ -1,0 +1,41 @@
+{
+  "name": "langcleaner",
+  "version": "1.0.0",
+  "description": "Smart i18n maintenance tool: dedupe keys, prune unused translations, and sync nested JSON structures.",
+  "main": "bin/index.js",
+  "type": "module",
+  "bin": {
+    "langcleaner": "./bin/index.js"
+  },
+  "scripts": {
+    "start": "node bin/index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "i18n",
+    "internationalization",
+    "json-cleaner",
+    "dedupe",
+    "unused-keys",
+    "localization",
+    "translate",
+    "refactor",
+    "cli"
+  ],
+  "author": "Recep Yalcin",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/recyalcin/langcleaner.git"
+  },
+  "bugs": {
+    "url": "https://github.com/recyalcin/langcleaner/issues"
+  },
+  "homepage": "https://github.com/recyalcin/langcleaner#readme",
+  "dependencies": {
+    "commander": "^11.1.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
