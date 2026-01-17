@@ -1,5 +1,9 @@
 # 🌍 LangCleaner
 
+![npm version](https://img.shields.io/npm/v/langcleaner)
+![npm downloads](https://img.shields.io/npm/dw/langcleaner)
+![license](https://img.shields.io/npm/l/langcleaner)
+
 **The intelligent i18n maintenance toolkit for nested or flat JSON.**
 
 LangCleaner is a CLI tool designed to keep your internationalization files clean, synchronized, and perfectly matched to your source code. It doesn't just find problems—it fixes them.
